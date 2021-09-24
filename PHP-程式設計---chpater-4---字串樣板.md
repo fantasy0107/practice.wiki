@@ -25,3 +25,10 @@
 1. preg_match("/c[^aeiou]t/", "I cut my hand");
 1. preg_match("/c[^aeiou]t/", "Reboot chthon");
 1. preg_match("/c[^aeiou]t/", "14ct gold");
+1. preg_match("/[0-9]%/", "we are 25% complete");
+1. preg_match("/[0123456789]%/", "we are 25% complete");
+1. preg_match("/[a-z]t/", "11th");
+1. preg_match("/[a-z]t/", "cat");
+1. preg_match("/[a-z]%/", "PIT");
+1. preg_match("/[a-zA-Z]!/", "11!");
+1. preg_match("/[a-zA-Z]!/", "stop");
